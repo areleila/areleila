@@ -2,20 +2,9 @@
 
 **Data Science · Applied Machine Learning · Product Analytics**
 
-I enjoy working at the intersection of quantitative research and product decision-making, using statistical analysis and machine learning to investigate practical problems.
+I use statistical analysis and machine learning to investigate practical problems and support data-driven product decisions.
 
-I hold a Master's in Data Science from Eastern University. My research interests include predictive analytics, infrastructure risk, model interpretability, and experimentation.
-
-## 🔬 Research & interests
-
-**Data Science Research Assistant — Eastern University**
-
-My research focuses on predictive analytics for water network condition assessment, including data preparation, supervised learning, and model interpretation.
-
-- Water network condition assessment and pipe failure prediction
-- Supervised learning, feature engineering, and sensitivity analysis
-- Statistical inference, model evaluation, and data visualization
-- Product experimentation and customer analytics
+I hold a Master's in Data Science from Eastern University. 
 
 ## 💻 Tools & technologies
 
