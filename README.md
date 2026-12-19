@@ -1,4 +1,4 @@
-# Hi, I'm Leila Are 👋
+# About Me
 
 **Data Science · Applied Machine Learning · Product Analytics**
 
