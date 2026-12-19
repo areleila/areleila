@@ -12,10 +12,11 @@ I use statistical analysis and machine learning to investigate practical problem
 
 | Project | Focus |
 | --- | --- |
+| [Wealth management online scheduling](https://github.com/areleila/wealth-management-scheduler) | Advisor booking, no-show risk modeling and operational analytics |
 | [Water pipe failure prediction](https://github.com/areleila/data-science-portfolio/blob/main/water-pipe-failure.ipynb) | Infrastructure risk, classification and model interpretation |
 | [Customer churn prediction](https://github.com/areleila/data-science-portfolio/blob/main/customer-churn.ipynb) | Retention analytics and predictive modeling |
 | [Financial fraud detection](https://github.com/areleila/data-science-portfolio/blob/main/financial-fraud.ipynb) | Imbalanced classification and risk evaluation |
 | [Product A/B testing](https://github.com/areleila/data-science-portfolio/blob/main/product-ab-testing.ipynb) | SQL, funnel analysis and statistical inference |
 
-These portfolio case studies use simulated datasets; see the [full repository](https://github.com/areleila/data-science-portfolio) for methods, reproducibility, and limitations.
+Portfolio projects use simulated datasets; see the [full repository](https://github.com/areleila/data-science-portfolio) for methods, reproducibility, and limitations.
 
